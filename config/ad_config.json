@@ -1,0 +1,7 @@
+{
+  "clicks_to_show_ad": 4,
+  "interstitial_enabled": true,
+  "rewarded_enabled": true,
+  "min_seconds_between_interstitials": 15,
+  "version": 1
+}
